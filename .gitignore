@@ -1,0 +1,7 @@
+node_modules
+dist
+*.local
+logs
+note.txt
+a.txt
+.DS_Store

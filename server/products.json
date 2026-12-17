@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Desk lamp",
+    "price": 35
+  },
+  {
+    "id": 2,
+    "title": "Oak chair",
+    "price": 120
+  },
+  {
+    "id": 3,
+    "title": "Notebook",
+    "price": 8
+  },
+  {
+    "id": 4,
+    "title": "Some prod",
+    "price": 25
+  }
+]
